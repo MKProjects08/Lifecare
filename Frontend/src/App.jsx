@@ -14,6 +14,7 @@ import Settings from "./pages/settings";
 import Sales from "./pages/sales";
 import AdminLayout from "./components/layout/AdminLayout";
 import Credits from "./pages/credits";
+import CreditByDate from "./pages/credit-by-date";
 import Agency from "./pages/agencies";
 import Customer from "./pages/customers";
 import User from "./pages/users";
@@ -92,6 +93,9 @@ function App() {
           </Route>
           <Route path="/credits" element={<AdminLayout />}>
             <Route index element={<Credits />} />
+          </Route>
+          <Route path="/credit-by-date" element={<AdminLayout />}>
+            <Route index element={<CreditByDate />} />
           </Route>
           <Route path="/agencies" element={<AdminLayout />}>
             <Route index element={<Agency />} />
